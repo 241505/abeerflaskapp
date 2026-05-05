@@ -1,0 +1,27 @@
+body {
+background-color: #eef2f7;
+font-family: Arial, sans-serif;
+}
+.container {
+margin-top: 30px;
+}
+h2 {
+font-weight: bold;
+}
+h4 {
+color: #333;
+
+14
+
+}
+h5 {
+color: green;
+}
+table {
+background-color: white;
+border-radius: 10px;
+overflow: hidden;
+}
+.card {
+border-radius: 10px;
+}
